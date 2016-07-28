@@ -1,0 +1,1 @@
+#Welcome to the Lost Text adventure game engine wiki!
